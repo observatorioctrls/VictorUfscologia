@@ -1,0 +1,55 @@
+/* UFSCologia - estilo retro (HTML 4.01 era) */
+html, body { height: 100%; margin: 0; padding: 0; }
+body { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14px; background-color: #FFFFF0; }
+h1 { font-size: 24px; color: #003300; }
+h2 { font-size: 18px; color: #004400; }
+.slogan { color: #CCFFCC; font-size: 10px; }
+.mini { font-size: 10px; color: #555555; }
+.sidebar { background-color: #F0FFF0; border-right: 1px solid #99CC99; }
+.box { border: 1px solid #99CC99; padding: 6px; margin: 8px 0; background-color: #FFFFFF; }
+.marq { color: #006600; }
+.marq { cursor: pointer; }
+.invisivel { color: #FFFFF0; }
+.guestbook-table td { font-size: 12px; }
+
+/* Simulação de blink (da época) */
+.blink { animation: blink-anim 1s steps(1, end) infinite; }
+@keyframes blink-anim { 50% { visibility: hidden; } }
+
+/* Estilo feio/retro para Últimas notícias */
+.news-main { font-family: "Comic Sans MS", Arial, Helvetica, sans-serif; background-color: #FFF6CC; border: 3px ridge #CC9933; padding: 8px; }
+.news-pager { background-color: #FFEE99; border-top: 2px dashed #CC9933; margin-top: 6px; padding: 4px; text-align: center; }
+.news-item { background-color: #FFFFCC; border: 3px groove #FF9900; padding: 8px; margin: 10px 0; }
+.news-title a { color: #0033CC; font-size: 18px; text-decoration: underline; }
+.news-title { font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
+.news-preview { color: #333333; font-size: 14px; line-height: 1.4; }
+
+/* Comentários estilo blog antigo */
+.comments { background: #FFF; border: 2px dashed #CC9933; padding: 8px; margin-top: 12px; }
+.comment { display: block; border-bottom: 1px dotted #999; padding: 6px 0; }
+.comment:last-child { border-bottom: none; }
+.comment-header { font-size: 12px; color: #333; margin-bottom: 4px; }
+.comment-author { font-weight: bold; color: #003366; }
+.comment-date { font-style: italic; color: #666; }
+.comment-body { font-size: 13px; color: #222; line-height: 1.4; }
+.comment-avatar { float: left; width: 32px; height: 32px; background: #EEE url('../img/comment_icon.png') no-repeat center center; background-size: 32px 32px; border: 1px solid #999; margin-right: 8px; }
+.comment-content { overflow: hidden; }
+.comment-actions { font-size: 10px; color: #777; margin-top: 4px; }
+.comment-actions a { color: #777; text-decoration: none; margin-right: 8px; }
+.comment-actions a:hover { text-decoration: underline; }
+
+/* Meta da notícia na listagem (contagem de comentários) */
+.news-meta { margin-top: 4px; font-size: 11px; color: #555; }
+.news-meta .comments-count { background: #FFEE99; border: 1px solid #CC9933; padding: 1px 4px; margin-left: 6px; }
+
+/* Formulário de comentários (retro anos 2000) */
+.comment-form { background: #FFFEF0; border: 3px ridge #CC9933; padding: 8px; margin-top: 12px; }
+.comment-form table { width: 100%; border-collapse: collapse; }
+.comment-form td { font-size: 12px; padding: 4px; vertical-align: top; }
+.comment-form input[type="text"], .comment-form input[type="email"], .comment-form textarea {
+	font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px; color: #000;
+	border: 1px solid #999; padding: 3px; width: 95%;
+}
+.comment-form textarea { height: 60px; }
+.comment-form .submit-row { text-align: right; }
+.comment-form .mini { color: #666; }

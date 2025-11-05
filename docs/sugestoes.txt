@@ -1,0 +1,52 @@
+UFSCologia — Ideias e Diretrizes (v1)
+
+Escopo resumido
+- Site fictício de ecologia da UFSCar (1995–2005), estilo e tecnologia da época.
+- Página principal com notícias banais e ARG com pistas escondidas para montar uma senha.
+- Senha correta redireciona para página secreta revelando um culto (obeliscos/veneração do sol), com estética “abandonada”.
+
+Decisões confirmadas
+- HTML: HTML 4.01 Transitional.
+- Players de áudio: haverá player na página inicial e na página secreta. Os arquivos serão adicionados depois; manteremos embeds prontos.
+
+Sugestões técnicas (fidelidade 1995–2005)
+- Stack: HTML 4.01 Transitional; CSS simples (um arquivo), JS “vanilla” (ES3/ES5). Evitar frameworks modernos.
+- Layout/estética: tabelas para layout, cores web-safe, fundos com bg color/padrões, GIFs/ícones pequenos, badges tipo “Under Construction”, “Best viewed in 800x600”.
+- Compatibilidade: evitar features pós-2008; usar <marquee>, <blink>(simulada), document.write, status bar (não confiável, mas ‘da época’).
+- Performance: páginas estáticas, imagens otimizadas (GIF/JPEG), nada de bundlers. Um CSS e um JS por página.
+- Acessibilidade mínima: texto alternativo em imagens, contraste razoável, links identificáveis.
+
+Sugestões criativas para o ARG
+- Camadas de pistas:
+  - Texto invisível (mesma cor do fundo; revelado ao selecionar).
+  - Comentários HTML com partes da senha e changelogs datados.
+  - Mensagem no console do navegador com uma dica (não crítico em browsers antigos, mas funciona hoje).
+  - Páginas de notícia e/ou 404 com easter eggs contendo números/letras.
+  - Nomes de arquivos e títulos com acenos (ex.: helios, obelisco, invictus).
+  - (Opcional futuro) Image map com hotspots para links secretos.
+  - (Opcional futuro) Guestbook estático com iniciais formando pistas.
+- Mecânica da senha:
+  - Senha composta por 4–6 fragmentos; ordem definida por datas/ordem das notícias.
+  - Exemplo usado no MVP: “SOL2002”. Letras via pistas textuais; números via console/404/comentários.
+- Página secreta (culto):
+  - Fundo escuro, GIFs solares, <marquee> para efeito “vivo”, contador “parado”, datas congeladas (ex.: 2002).
+  - Linguagem sugestiva e ritualística, sem violência gráfica.
+
+Estrutura de pastas (proposta)
+- /index.html — Home com notícias, pistas e campo da senha.
+- /secret/helioliturgia.html — Página secreta do culto (estética abandonada).
+- /assets/css/style.css — Estilos simples retro.
+- /assets/js/main.js — Validação de senha e pequenas mensagens.
+- /news/*.html — 2–3 notícias curtas com pistas adicionais.
+- /404.html — Página “removida/erro” contendo pista.
+- /docs/sugestoes.txt — Este documento.
+
+Ideias futuras (nice-to-have)
+- Mapa do campus em baixa resolução com <map><area> e hotspots secretos.
+- Sprite/GIFs animados (sol, obelisco), contador de visitas com imagem GIF.
+- “Última atualização” dinâmica travada em data antiga.
+- Versão XHTML 1.0 Transitional opcional para variar fidelidade.
+
+Notas de implementação
+- Codificação: usaremos UTF-8, mesmo em HTML 4.01, para facilitar textos em PT-BR.
+- Evitar dependência de CDN/externos; tudo local.
